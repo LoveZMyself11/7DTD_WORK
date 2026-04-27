@@ -1,0 +1,17 @@
+{
+  "name": "7dtd-server-manager",
+  "version": "1.0.0",
+  "description": "7 Days to Die Server Manager Backend",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": ["7dtd", "server", "manager"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}
